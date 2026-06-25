@@ -1,0 +1,8 @@
+metric,quantity,unit_price,discount_pct,gross_sales,net_sales,customer_age,realized_sales
+quantity,1.0,-0.065,-0.043,0.244,0.243,-0.067,0.273
+unit_price,-0.065,1.0,0.01,0.842,0.839,0.009,0.563
+discount_pct,-0.043,0.01,1.0,-0.013,-0.069,0.038,-0.038
+gross_sales,0.244,0.842,-0.013,1.0,0.997,0.002,0.705
+net_sales,0.243,0.839,-0.069,0.997,1.0,-0.002,0.71
+customer_age,-0.067,0.009,0.038,0.002,-0.002,1.0,0.012
+realized_sales,0.273,0.563,-0.038,0.705,0.71,0.012,1.0

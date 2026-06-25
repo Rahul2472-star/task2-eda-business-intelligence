@@ -1,0 +1,5 @@
+product_category,orders,units_sold,booked_net_sales,realized_sales,avg_order_value,return_rate,cancellation_rate
+Home & Kitchen,34,111,298889.06,181891.18,8790.8547,0.2353,0.2353
+Sports,35,109,183818.91,80132.01,5251.9689,0.3143,0.2
+Electronics,33,82,115663.9,41448.25,3504.9667,0.2424,0.3939
+Stationery,36,107,31823.99,17362.9,883.9997,0.3333,0.3056

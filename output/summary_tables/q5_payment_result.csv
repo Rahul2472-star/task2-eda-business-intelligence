@@ -1,0 +1,5 @@
+payment_method,orders,realized_sales,avg_order_value
+Card,51,135795.78,3919.83
+UPI,33,49281.06,4203.98
+Net Banking,33,46309.99,4186.51
+Cash,21,89447.51,7304.67

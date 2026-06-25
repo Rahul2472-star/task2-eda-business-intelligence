@@ -1,0 +1,3 @@
+sales_channel,orders,customers,realized_sales,avg_order_value,delivery_rate
+Offline,84,12,171277.24,4441.1064,0.4167
+Online,54,13,149557.1,4761.9059,0.463

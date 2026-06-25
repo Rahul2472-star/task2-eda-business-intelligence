@@ -1,0 +1,4 @@
+order_status,orders,booked_net_sales,realized_sales
+Delivered,60,320834.34,320834.34
+Cancelled,39,187489.16,0.0
+Returned,39,121872.36,0.0

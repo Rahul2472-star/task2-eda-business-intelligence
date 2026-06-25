@@ -1,0 +1,139 @@
+transaction_id,order_date,order_month,customer_id,customer_name,email,date_of_birth,customer_age,city,product_category,product_name,quantity,unit_price,discount_pct,gross_sales,net_sales,payment_method,order_status,sales_channel,is_returned
+T1101,2025-01-01,2025-01,C001,Aarav Sharma,aarav.sharma@example.com,1998-04-12,27.0,Ahmedabad,Home & Kitchen,Air Fryer,1,9021.38,0.05,9021.38,8570.31,UPI,Delivered,Online,False
+T1143,2025-01-02,2025-01,C003,Kabir Rao,kabir.rao@example.com,2001-01-27,24.0,Delhi,Sports,Cricket Bat,4,1971.75,0.05,7887.0,7492.65,UPI,Delivered,Offline,False
+T1047,2025-01-04,2025-01,C007,Ishaan Patel,ishaan.patel@example.com,1994-07-18,30.0,Surat,Sports,Cricket Bat,3,1958.65,0.05,5875.95,5582.15,Net Banking,Returned,Offline,True
+T1054,2025-01-04,2025-01,C004,Meera Iyer,meera.iyer@example.com,1992-11-20,32.0,Bengaluru,Sports,Yoga Mat,3,735.84,0.0,2207.52,2207.52,Net Banking,Returned,Online,True
+T1132,2025-01-05,2025-01,C002,Diya Mehta,diya.mehta@example.com,1995-09-03,29.0,Mumbai,Stationery,Notebook Pack,3,0.25,0.15,0.75,0.64,Card,Delivered,Offline,False
+T1091,2025-01-08,2025-01,C001,Aarav Sharma,aarav.sharma@example.com,1998-04-12,27.0,Ahmedabad,Sports,Yoga Mat,4,674.83,0.15,2699.32,2294.42,Card,Delivered,Offline,False
+T1123,2025-01-08,2025-01,C003,Kabir Rao,kabir.rao@example.com,2001-01-27,24.0,Delhi,Home & Kitchen,Coffee Mug,2,290.25,0.15,580.5,493.42,Card,Delivered,Online,False
+T1040,2025-01-09,2025-01,C010,Tara Singh,tara.singh@example.com,2000-10-09,24.0,Chandigarh,Stationery,Gel Pen Set,2,160.74,0.1,321.48,289.33,Net Banking,Delivered,Offline,False
+T1045,2025-01-09,2025-01,C005,Rohan Das,rohan.das@example.com,1989-06-14,36.0,Kolkata,Electronics,Laptop Sleeve,1,871.72,0.15,871.72,740.96,Card,Cancelled,Online,False
+T1142,2025-01-09,2025-01,C002,Diya Mehta,diya.mehta@example.com,1995-09-03,29.0,Mumbai,Home & Kitchen,Bedsheet Set,2,1232.63,0.0,2465.26,2465.26,Cash,Returned,Offline,True
+T1032,2025-01-15,2025-01,C002,Diya Mehta,diya.mehta@example.com,1995-09-03,29.0,Mumbai,Sports,Cricket Bat,2,1896.18,0.05,3792.36,3602.74,Net Banking,Delivered,Offline,False
+T1025,2025-01-15,2025-01,C005,Rohan Das,rohan.das@example.com,1989-06-14,36.0,Kolkata,Stationery,Notebook Pack,1,265.04,0.0,265.04,265.04,Cash,Delivered,Offline,False
+T1015,2025-01-15,2025-01,C005,Rohan Das,rohan.das@example.com,1989-06-14,36.0,Kolkata,Electronics,Wireless Mouse,4,816.22,0.1,3264.88,2938.39,Card,Returned,Offline,True
+T1020,2025-01-17,2025-01,C010,Tara Singh,tara.singh@example.com,2000-10-09,24.0,Chandigarh,Home & Kitchen,Bedsheet Set,4,1191.69,0.1,4766.76,4290.08,Card,Cancelled,Offline,False
+T1001,2025-01-17,2025-01,C001,Aarav Sharma,aarav.sharma@example.com,1998-04-12,27.0,Ahmedabad,Home & Kitchen,Coffee Mug,4,296.08,0.05,1184.32,1125.1,Card,Returned,Online,True
+T1102,2025-01-17,2025-01,C002,Diya Mehta,,1995-09-03,29.0,Mumbai,Sports,Yoga Mat,4,752.69,0.0,3010.76,3010.76,UPI,Returned,Offline,True
+T1002,2025-01-18,2025-01,C002,Diya Mehta,diya.mehta@example.com,1995-09-03,29.0,Mumbai,Sports,Running Shoes,3,3645.2,0.15,10935.6,9295.26,Net Banking,Returned,Online,True
+T1052,2025-01-20,2025-01,C002,Diya Mehta,diya.mehta@example.com,1995-09-03,29.0,Mumbai,Electronics,Bluetooth Speaker,3,2466.66,0.0,7399.98,7399.98,Net Banking,Delivered,Offline,False
+T1136,2025-01-21,2025-01,C006,Ananya Nair,,1999-12-05,25.0,Kochi,Stationery,Gel Pen Set,3,147.57,0.1,442.71,398.44,UPI,Cancelled,Offline,False
+T1106,2025-01-22,2025-01,C006,Ananya Nair,ananya.nair@example.com,1999-12-05,25.0,Kochi,Sports,Cricket Bat,4,1831.57,0.0,7326.28,7326.28,Card,Returned,Online,True
+T1098,2025-01-23,2025-01,C008,Sara Khan,sara.khan@example.com,1997-03-30,28.0,Hyderabad,Sports,Running Shoes,3,3636.27,0.1,10908.81,9817.93,Cash,Delivered,Offline,False
+T1088,2025-01-23,2025-01,C008,Sara Khan,sara.khan@example.com,1997-03-30,28.0,Hyderabad,Stationery,Gel Pen Set,2,0.15,0.1,0.3,0.27,Card,Delivered,Online,False
+T1068,2025-01-25,2025-01,C008,Sara Khan,,1997-03-30,28.0,Hyderabad,Home & Kitchen,Bedsheet Set,4,1201.73,0.1,4806.92,4326.23,Net Banking,Cancelled,Online,False
+T1150,2025-01-25,2025-01,C010,Tara Singh,tara.singh@example.com,2000-10-09,24.0,Chandigarh,Sports,Yoga Mat,1,754.65,0.1,754.65,679.18,Cash,Cancelled,Offline,False
+T1012,2025-01-26,2025-01,C002,Diya Mehta,diya.mehta@example.com,1995-09-03,29.0,Mumbai,Home & Kitchen,Coffee Mug,4,275.43,0.0,1101.72,1101.72,Net Banking,Cancelled,Offline,False
+T1081,2025-01-26,2025-01,C001,Aarav Sharma,aarav.sharma@example.com,1998-04-12,27.0,Ahmedabad,Stationery,Desk Organizer,4,562.56,0.15,2250.24,1912.7,Cash,Delivered,Online,False
+T1122,2025-01-26,2025-01,C002,Diya Mehta,diya.mehta@example.com,1995-09-03,29.0,Mumbai,Electronics,Wireless Mouse,3,785.27,0.05,2355.81,2238.02,Card,Cancelled,Offline,False
+T1014,2025-01-26,2025-01,C004,Meera Iyer,meera.iyer@example.com,1992-11-20,32.0,Bengaluru,Stationery,Notebook Pack,1,255.71,0.0,255.71,255.71,UPI,Cancelled,Offline,False
+T1119,2025-01-27,2025-01,C009,Nikhil Verma,,1990-02-22,35.0,Pune,Electronics,Laptop Sleeve,3,882.87,0.15,2648.61,2251.32,UPI,Delivered,Offline,False
+T1105,2025-01-29,2025-01,C005,Rohan Das,rohan.das@example.com,1989-06-14,36.0,Kolkata,Home & Kitchen,Bedsheet Set,1,1200.6,0.1,1200.6,1080.54,Net Banking,Returned,Online,True
+T1060,2025-01-30,2025-01,C010,Tara Singh,tara.singh@example.com,2000-10-09,24.0,Chandigarh,Home & Kitchen,Coffee Mug,1,282.43,0.1,282.43,254.19,Card,Returned,Online,True
+T1030,2025-01-31,2025-01,C010,Tara Singh,tara.singh@example.com,2000-10-09,24.0,Chandigarh,Electronics,Bluetooth Speaker,2,2531.41,0.1,5062.82,4556.54,UPI,Returned,Offline,True
+T1077,2025-01-31,2025-01,C007,Ishaan Patel,ishaan.patel@example.com,1994-07-18,31.0,Surat,Stationery,Gel Pen Set,4,151.23,0.05,604.92,574.67,Net Banking,Cancelled,Offline,False
+T1079,2025-01-31,2025-01,C009,Nikhil Verma,nikhil.verma@example.com,1990-02-22,35.0,Pune,Home & Kitchen,Air Fryer,1,8587.32,0.0,8587.32,8587.32,UPI,Returned,Offline,True
+T1053,2025-02-02,2025-02,C003,Kabir Rao,kabir.rao@example.com,2001-01-27,24.0,Delhi,Home & Kitchen,Air Fryer,4,8912.88,0.05,35651.52,33868.94,Cash,Cancelled,Offline,False
+T1029,2025-02-04,2025-02,CUST_GENERATED_0029,Nikhil Verma,nikhil.verma@example.com,1990-02-22,35.0,Pune,Stationery,Gel Pen Set,2,140.53,0.1,281.06,252.95,Card,Returned,Offline,True
+T1059,2025-02-04,2025-02,C009,Nikhil Verma,nikhil.verma@example.com,1990-02-22,35.0,Pune,Stationery,Desk Organizer,4,580.82,0.15,2323.28,1974.79,Net Banking,Cancelled,Offline,False
+T1094,2025-02-05,2025-02,C004,Meera Iyer,meera.iyer@example.com,1992-11-20,32.0,Bengaluru,Home & Kitchen,Bedsheet Set,1,1200.6,0.15,1200.6,1020.51,Card,Delivered,Online,False
+T1120,2025-02-07,2025-02,C010,Tara Singh,tara.singh@example.com,2000-10-09,24.0,Chandigarh,Sports,Running Shoes,4,3310.75,0.1,13243.0,11918.7,Card,Delivered,Offline,False
+T1108,2025-02-09,2025-02,C008,Sara Khan,sara.khan@example.com,1997-03-30,28.0,Hyderabad,Home & Kitchen,Coffee Mug,4,290.25,0.1,1161.0,1044.9,Card,Delivered,Online,False
+T1144,2025-02-12,2025-02,C004,Meera Iyer,meera.iyer@example.com,1992-11-20,32.0,Bengaluru,Electronics,Wireless Mouse,1,844.78,0.0,844.78,844.78,Card,Cancelled,Offline,False
+T1064,2025-02-15,2025-02,C004,Meera Iyer,meera.iyer@example.com,1992-11-20,32.0,Bengaluru,Home & Kitchen,Air Fryer,3,8385.13,0.1,25155.39,22639.85,Card,Delivered,Online,False
+T1103,2025-02-16,2025-02,C003,Kabir Rao,kabir.rao@example.com,2001-01-27,24.0,Delhi,Stationery,Gel Pen Set,3,150.73,0.05,452.19,429.58,Card,Cancelled,Offline,False
+T1145,2025-02-17,2025-02,CUST_GENERATED_0145,Rohan Das,rohan.das@example.com,1989-06-14,36.0,Kolkata,Home & Kitchen,Coffee Mug,3,276.5,0.15,829.5,705.08,Cash,Cancelled,Offline,False
+T1141,2025-02-18,2025-02,C001,Aarav Sharma,aarav.sharma@example.com,1998-04-12,27.0,Ahmedabad,Electronics,Laptop Sleeve,4,881.66,0.0,3526.64,3526.64,Card,Delivered,Offline,False
+T1018,2025-02-23,2025-02,C008,Sara Khan,sara.khan@example.com,1997-03-30,28.0,Hyderabad,Stationery,Gel Pen Set,2,150.36,0.1,300.72,270.65,Net Banking,Cancelled,Offline,False
+T1031,2025-02-23,2025-02,C001,Unknown,aarav.sharma@example.com,1998-04-12,27.0,Ahmedabad,Home & Kitchen,Air Fryer,1,9122.57,0.05,9122.57,8666.44,UPI,Cancelled,Online,False
+T1050,2025-02-24,2025-02,C010,Tara Singh,tara.singh@example.com,2000-10-09,24.0,Chandigarh,Sports,Running Shoes,1,3590.18,0.1,3590.18,3231.16,Net Banking,Returned,Online,True
+T1104,2025-02-24,2025-02,C004,Meera Iyer,meera.iyer@example.com,1992-11-20,32.0,Bengaluru,Electronics,Laptop Sleeve,2,927.74,0.1,1855.48,1669.93,Cash,Returned,Offline,True
+T1035,2025-02-24,2025-02,C005,Rohan Das,rohan.das@example.com,1989-06-14,36.0,Kolkata,Home & Kitchen,Bedsheet Set,3,1123.91,0.1,3371.73,3034.56,Card,Delivered,Online,False
+T1022,2025-02-24,2025-02,C002,Diya Mehta,diya.mehta@example.com,1995-09-03,29.0,Mumbai,Stationery,Desk Organizer,3,0.59,0.1,1.77,1.59,Card,Delivered,Online,False
+T1090,2025-02-24,2025-02,C010,Tara Singh,tara.singh@example.com,2000-10-09,24.0,Chandigarh,Home & Kitchen,Air Fryer,3,8881.51,0.1,26644.53,23980.08,Card,Delivered,Offline,False
+T1026,2025-02-25,2025-02,C006,Ananya Nair,ananya.nair@example.com,1999-12-05,25.0,Kochi,Electronics,Wireless Mouse,4,757.68,0.1,3030.72,2727.65,Net Banking,Delivered,Offline,False
+T1016,2025-02-25,2025-02,C006,Ananya Nair,ananya.nair@example.com,1999-12-05,25.0,Kochi,Home & Kitchen,Air Fryer,3,8412.95,0.0,25238.85,25238.85,Card,Delivered,Online,False
+T1084,2025-02-26,2025-02,C004,Meera Iyer,meera.iyer@example.com,,,Bengaluru,Stationery,Notebook Pack,2,234.97,0.0,469.94,469.94,Net Banking,Returned,Online,True
+T1067,2025-02-28,2025-02,C007,Ishaan Patel,ishaan.patel@example.com,1994-07-18,31.0,Surat,Electronics,Bluetooth Speaker,4,2610.75,0.1,10443.0,9398.7,Cash,Cancelled,Offline,False
+T1055,2025-03-02,2025-03,C005,Rohan Das,rohan.das@example.com,1989-06-14,36.0,Kolkata,Stationery,Gel Pen Set,3,151.53,0.15,454.59,386.4,Cash,Returned,Online,True
+T1111,2025-03-04,2025-03,C001,Aarav Sharma,aarav.sharma@example.com,1998-04-12,27.0,Ahmedabad,Electronics,Wireless Mouse,1,790.23,0.1,790.23,711.21,UPI,Delivered,Offline,False
+T1043,2025-03-10,2025-03,C003,Kabir Rao,kabir.rao@example.com,2001-01-27,24.0,Delhi,Sports,Yoga Mat,20,747.85,0.15,14957.0,12713.45,Card,Delivered,Online,False
+T1056,2025-03-16,2025-03,C006,Ananya Nair,ananya.nair@example.com,,,Kochi,Electronics,Laptop Sleeve,1,888.34,0.05,888.34,843.92,Cash,Cancelled,Offline,False
+T1140,2025-03-16,2025-03,C010,Tara Singh,tara.singh@example.com,,,Chandigarh,Stationery,Desk Organizer,1,559.21,0.1,559.21,503.29,UPI,Returned,Offline,True
+T1137,2025-03-17,2025-03,C007,Ishaan Patel,ishaan.patel@example.com,1994-07-18,31.0,Surat,Electronics,Bluetooth Speaker,4,2692.75,0.0,10771.0,10771.0,Net Banking,Cancelled,Offline,False
+T1149,2025-03-18,2025-03,C009,Nikhil Verma,nikhil.verma@example.com,1990-02-22,35.0,Pune,Home & Kitchen,Air Fryer,4,9177.21,0.1,36708.84,33037.96,Cash,Delivered,Offline,False
+T1129,2025-03-19,2025-03,C009,Nikhil Verma,nikhil.verma@example.com,1990-02-22,35.0,Pune,Stationery,Desk Organizer,20,607.35,0.0,12147.0,12147.0,UPI,Delivered,Offline,False
+T1011,2025-03-20,2025-03,C001,Aarav Sharma,aarav.sharma@example.com,1998-04-12,27.0,Ahmedabad,Stationery,Desk Organizer,4,588.22,0.15,2352.88,1999.95,Card,Returned,Offline,True
+T1010,2025-03-21,2025-03,C010,Tara Singh,tara.singh@example.com,2000-10-09,24.0,Chandigarh,Sports,Cricket Bat,1,1959.85,0.1,1959.85,1763.86,Card,Cancelled,Offline,False
+T1034,2025-03-21,2025-03,C004,Meera Iyer,,1992-11-20,32.0,Bengaluru,Electronics,Laptop Sleeve,2,945.93,0.0,1891.86,1891.86,Net Banking,Returned,Online,True
+T1099,2025-03-23,2025-03,C009,Nikhil Verma,nikhil.verma@example.com,1990-02-22,35.0,Pune,Stationery,Notebook Pack,1,258.35,0.0,258.35,258.35,Card,Delivered,Online,False
+T1009,2025-03-25,2025-03,C009,Nikhil Verma,nikhil.verma@example.com,1990-02-22,35.0,Pune,Home & Kitchen,Bedsheet Set,1,1194.34,0.05,1194.34,1134.62,Cash,Returned,Offline,True
+T1013,2025-03-27,2025-03,C003,Kabir Rao,kabir.rao@example.com,2001-01-27,24.0,Delhi,Sports,Running Shoes,3,3656.16,0.1,10968.48,9871.63,UPI,Returned,Online,True
+T1109,2025-03-28,2025-03,C009,Nikhil Verma,nikhil.verma@example.com,1990-02-22,35.0,Pune,Sports,Running Shoes,2,3345.38,0.0,6690.76,6690.76,UPI,Returned,Offline,True
+TXN_GENERATED_0152,2025-03-28,2025-03,C010,Tara Singh,missing.id@example.com,2000-10-09,24.0,Chandigarh,Stationery,Desk Organizer,1,573.37,0.1,573.37,516.03,UPI,Returned,Online,True
+T1070,2025-03-28,2025-03,C010,Tara Singh,tara.singh@example.com,2000-10-09,24.0,Chandigarh,Stationery,Desk Organizer,1,573.37,0.1,573.37,516.03,UPI,Returned,Online,True
+T1027,2025-03-31,2025-03,C007,Ishaan Patel,ishaan.patel@example.com,1994-07-18,31.0,Surat,Home & Kitchen,Coffee Mug,3,295.75,0.05,887.25,842.89,Card,Returned,Online,True
+T1007,2025-04-01,2025-04,C007,Ishaan Patel,ishaan.patel@example.com,1994-07-18,31.0,Surat,Stationery,Gel Pen Set,1,140.76,0.1,140.76,126.68,Net Banking,Cancelled,Online,False
+T1130,2025-04-01,2025-04,C010,Tara Singh,tara.singh@example.com,2000-10-09,24.0,Chandigarh,Electronics,Laptop Sleeve,4,842.18,0.1,3368.72,3031.85,UPI,Cancelled,Offline,False
+T1075,2025-04-02,2025-04,C005,Rohan Das,rohan.das@example.com,1989-06-14,36.0,Kolkata,Home & Kitchen,Coffee Mug,4,281.4,0.15,1125.6,956.76,Cash,Delivered,Offline,False
+T1112,2025-04-03,2025-04,C002,Diya Mehta,diya.mehta@example.com,,,Mumbai,Home & Kitchen,Air Fryer,4,9024.45,0.1,36097.8,32488.02,Net Banking,Cancelled,Offline,False
+T1135,2025-04-04,2025-04,C005,Rohan Das,rohan.das@example.com,1989-06-14,36.0,Kolkata,Sports,Running Shoes,3,3758.32,0.1,11274.96,10147.46,UPI,Cancelled,Online,False
+T1080,2025-04-05,2025-04,C010,Tara Singh,tara.singh@example.com,2000-10-09,24.0,Chandigarh,Sports,Cricket Bat,3,1989.92,0.1,5969.76,5372.78,UPI,Delivered,Offline,False
+T1033,2025-04-09,2025-04,C003,Kabir Rao,kabir.rao@example.com,2001-01-27,24.0,Delhi,Stationery,Desk Organizer,2,576.67,0.15,1153.34,980.34,UPI,Returned,Offline,True
+T1048,2025-04-16,2025-04,C008,Sara Khan,sara.khan@example.com,1997-03-30,28.0,Hyderabad,Electronics,Wireless Mouse,2,837.88,0.0,1675.76,1675.76,Cash,Delivered,Offline,False
+T1127,2025-04-22,2025-04,C007,Ishaan Patel,ishaan.patel@example.com,1994-07-18,31.0,Surat,Home & Kitchen,Air Fryer,1,8317.61,0.1,8317.61,7485.85,Net Banking,Delivered,Offline,False
+T1039,2025-04-23,2025-04,C009,Nikhil Verma,nikhil.verma@example.com,1990-02-22,35.0,Pune,Sports,Running Shoes,3,3362.38,0.5,10087.14,5043.57,Card,Delivered,Offline,False
+T1131,2025-04-24,2025-04,C001,Aarav Sharma,aarav.sharma@example.com,1998-04-12,27.0,Ahmedabad,Home & Kitchen,Bedsheet Set,3,1137.13,0.0,3411.39,3411.39,Card,Delivered,Online,False
+T1074,2025-04-25,2025-04,C004,Meera Iyer,meera.iyer@example.com,1992-11-20,32.0,Bengaluru,Electronics,Wireless Mouse,1,829.03,0.05,829.03,787.58,Card,Returned,Offline,True
+T1028,2025-04-28,2025-04,C008,Sara Khan,sara.khan@example.com,,,Hyderabad,Sports,Yoga Mat,3,689.58,0.0,2068.74,2068.74,Card,Delivered,Online,False
+T1082,2025-04-30,2025-04,C002,Diya Mehta,diya.mehta@example.com,1995-09-03,30.0,Mumbai,Electronics,Laptop Sleeve,3,881.66,0.05,2644.98,2512.73,Cash,Cancelled,Online,False
+T1036,2025-04-30,2025-04,C006,Ananya Nair,ananya.nair@example.com,1999-12-05,25.0,Kochi,Stationery,Notebook Pack,3,259.7,0.1,779.1,701.19,Card,Returned,Offline,True
+T1146,2025-05-02,2025-05,C006,Ananya Nair,ananya.nair@example.com,1999-12-05,25.0,Kochi,Sports,Running Shoes,2,3696.5,0.0,7393.0,7393.0,UPI,Cancelled,Offline,False
+T1062,2025-05-04,2025-05,C002,Unknown,diya.mehta@example.com,1995-09-03,30.0,Mumbai,Stationery,Notebook Pack,1,241.75,0.05,241.75,229.66,UPI,Cancelled,Offline,False
+T1110,2025-05-08,2025-05,C010,Tara Singh,tara.singh@example.com,2000-10-09,25.0,Chandigarh,Stationery,Notebook Pack,3,0.26,0.1,0.78,0.7,Card,Delivered,Offline,False
+T1061,2025-05-09,2025-05,C001,Aarav Sharma,aarav.sharma@example.com,1998-04-12,27.0,Ahmedabad,Sports,Running Shoes,1,3316.85,0.15,3316.85,2819.32,UPI,Returned,Offline,True
+T1117,2025-05-09,2025-05,C007,Ishaan Patel,ishaan.patel@example.com,1994-07-18,31.0,Surat,Sports,Cricket Bat,1,1929.64,0.5,1929.64,964.82,UPI,Delivered,Offline,False
+T1100,2025-05-09,2025-05,C010,Tara Singh,tara.singh@example.com,2000-10-09,25.0,Chandigarh,Electronics,Bluetooth Speaker,3,2543.6,0.1,7630.8,6867.72,Card,Delivered,Offline,False
+T1089,2025-05-11,2025-05,C009,Nikhil Verma,nikhil.verma@example.com,1990-02-22,35.0,Pune,Electronics,Bluetooth Speaker,4,2417.18,0.15,9668.72,8218.41,Card,Returned,Online,True
+T1113,2025-05-13,2025-05,C003,Kabir Rao,kabir.rao@example.com,2001-01-27,24.0,Delhi,Sports,Yoga Mat,3,732.54,0.0,2197.62,2197.62,UPI,Cancelled,Online,False
+T1083,2025-05-14,2025-05,C003,Kabir Rao,kabir.rao@example.com,2001-01-27,24.0,Delhi,Home & Kitchen,Bedsheet Set,4,1249.36,0.1,4997.44,4497.7,Net Banking,Delivered,Offline,False
+T1071,2025-05-14,2025-05,C001,Aarav Sharma,aarav.sharma@example.com,1998-04-12,27.0,Ahmedabad,Electronics,Laptop Sleeve,2,881.66,0.0,1763.32,1763.32,Card,Delivered,Offline,False
+T1085,2025-05-14,2025-05,C005,Rohan Das,,1989-06-14,36.0,Kolkata,Electronics,Wireless Mouse,2,828.36,0.0,1656.72,1656.72,Net Banking,Cancelled,Online,False
+T1116,2025-05-15,2025-05,CUST_GENERATED_0116,Ananya Nair,ananya.nair@example.com,1999-12-05,25.0,Kochi,Home & Kitchen,Bedsheet Set,4,1261.76,0.0,5047.04,5047.04,Net Banking,Delivered,Online,False
+T1042,2025-05-20,2025-05,C002,Diya Mehta,diya.mehta@example.com,1995-09-03,30.0,Mumbai,Home & Kitchen,Air Fryer,2,8327.19,0.1,16654.38,14988.94,Card,Cancelled,Offline,False
+T1086,2025-05-22,2025-05,C006,Ananya Nair,ananya.nair@example.com,1999-12-05,25.0,Kochi,Home & Kitchen,Coffee Mug,20,293.09,0.05,5861.8,5568.71,Net Banking,Delivered,Offline,False
+T1107,2025-05-23,2025-05,C007,Ishaan Patel,ishaan.patel@example.com,1994-07-18,31.0,Surat,Stationery,Desk Organizer,3,611.9,0.15,1835.7,1560.34,Card,Delivered,Offline,False
+T1063,2025-05-24,2025-05,C003,Kabir Rao,kabir.rao@example.com,2001-01-27,24.0,Delhi,Electronics,Wireless Mouse,4,740.64,0.05,2962.56,2814.43,Net Banking,Delivered,Online,False
+T1058,2025-05-28,2025-05,CUST_GENERATED_0058,Sara Khan,sara.khan@example.com,1997-03-30,28.0,Hyderabad,Sports,Cricket Bat,4,1767.3,0.0,7069.2,7069.2,Cash,Delivered,Online,False
+T1004,2025-05-29,2025-05,C004,Meera Iyer,meera.iyer@example.com,1992-11-20,33.0,Bengaluru,Electronics,Bluetooth Speaker,3,2389.94,0.05,7169.82,6811.33,UPI,Cancelled,Online,False
+T1049,2025-05-30,2025-05,C009,Nikhil Verma,nikhil.verma@example.com,1990-02-22,35.0,Pune,Home & Kitchen,Coffee Mug,1,281.0,0.1,281.0,252.9,Card,Delivered,Offline,False
+T1044,2025-05-31,2025-05,C004,Meera Iyer,meera.iyer@example.com,1992-11-20,33.0,Bengaluru,Stationery,Desk Organizer,4,0.57,0.0,2.28,2.28,Cash,Cancelled,Offline,False
+T1003,2025-06-01,2025-06,C003,Kabir Rao,kabir.rao@example.com,2001-01-27,24.0,Delhi,Stationery,Notebook Pack,2,243.85,0.0,487.7,487.7,Net Banking,Returned,Online,True
+T1128,2025-06-02,2025-06,C008,Sara Khan,sara.khan@example.com,1997-03-30,28.0,Hyderabad,Sports,Cricket Bat,2,1980.62,0.05,3961.24,3763.18,Net Banking,Delivered,Offline,False
+T1126,2025-06-02,2025-06,C006,Ananya Nair,ananya.nair@example.com,1999-12-05,25.0,Kochi,Electronics,Bluetooth Speaker,4,2558.64,0.1,10234.56,9211.1,Cash,Cancelled,Offline,False
+T1096,2025-06-03,2025-06,C006,Ananya Nair,ananya.nair@example.com,1999-12-05,25.0,Kochi,Electronics,Wireless Mouse,1,837.48,0.0,837.48,837.48,Net Banking,Delivered,Offline,False
+T1097,2025-06-03,2025-06,C007,Ishaan Patel,ishaan.patel@example.com,1994-07-18,31.0,Surat,Home & Kitchen,Coffee Mug,3,315.17,0.05,945.51,898.23,UPI,Delivered,Online,False
+T1041,2025-06-03,2025-06,C001,Aarav Sharma,aarav.sharma@example.com,1998-04-12,27.0,Ahmedabad,Electronics,Bluetooth Speaker,4,2533.22,0.0,10132.88,10132.88,UPI,Delivered,Online,False
+T1087,2025-06-03,2025-06,CUST_GENERATED_0087,Ishaan Patel,ishaan.patel@example.com,1994-07-18,31.0,Surat,Sports,Running Shoes,4,3285.41,0.05,13141.64,12484.56,Net Banking,Returned,Online,True
+T1005,2025-06-05,2025-06,C005,Rohan Das,rohan.das@example.com,1989-06-14,36.0,Kolkata,Home & Kitchen,Air Fryer,4,8678.04,0.0,34712.16,34712.16,Cash,Delivered,Online,False
+T1093,2025-06-06,2025-06,C003,Unknown,kabir.rao@example.com,2001-01-27,24.0,Delhi,Electronics,Laptop Sleeve,1,861.72,0.05,861.72,818.63,Net Banking,Cancelled,Offline,False
+T1148,2025-06-10,2025-06,C008,Sara Khan,sara.khan@example.com,1997-03-30,28.0,Hyderabad,Electronics,Bluetooth Speaker,1,2332.99,0.0,2332.99,2332.99,UPI,Returned,Offline,True
+T1147,2025-06-13,2025-06,C007,Ishaan Patel,ishaan.patel@example.com,1994-07-18,31.0,Surat,Stationery,Notebook Pack,2,252.6,0.05,505.2,479.94,Card,Delivered,Offline,False
+T1124,2025-06-14,2025-06,C004,Unknown,meera.iyer@example.com,1992-11-20,33.0,Bengaluru,Sports,Yoga Mat,1,669.12,0.0,669.12,669.12,Card,Delivered,Online,False
+T1121,2025-06-16,2025-06,C001,Aarav Sharma,aarav.sharma@example.com,1998-04-12,27.0,Ahmedabad,Stationery,Notebook Pack,4,251.23,0.0,1004.92,1004.92,Net Banking,Cancelled,Offline,False
+T1065,2025-06-17,2025-06,C005,Rohan Das,rohan.das@example.com,1989-06-14,36.0,Kolkata,Sports,Yoga Mat,3,654.45,0.0,1963.35,1963.35,Card,Delivered,Online,False
+T1066,2025-06-17,2025-06,C006,Ananya Nair,ananya.nair@example.com,1999-12-05,26.0,Kochi,Stationery,Gel Pen Set,3,0.16,0.0,0.48,0.48,Net Banking,Delivered,Offline,False
+T1021,2025-06-19,2025-06,C001,Aarav Sharma,aarav.sharma@example.com,1998-04-12,27.0,Ahmedabad,Sports,Cricket Bat,1,1958.65,0.05,1958.65,1860.72,Card,Delivered,Online,False
+T1072,2025-06-21,2025-06,C002,Diya Mehta,diya.mehta@example.com,1995-09-03,30.0,Mumbai,Sports,Running Shoes,3,3488.31,0.0,10464.93,10464.93,Card,Returned,Offline,True
+T1078,2025-06-21,2025-06,C008,Sara Khan,sara.khan@example.com,1997-03-30,28.0,Hyderabad,Electronics,Bluetooth Speaker,1,2535.02,0.5,2535.02,1267.51,Card,Returned,Offline,True
+T1073,2025-06-23,2025-06,C003,Kabir Rao,kabir.rao@example.com,2001-01-27,24.0,Delhi,Stationery,Notebook Pack,4,255.08,0.0,1020.32,1020.32,UPI,Returned,Offline,True
+T1118,2025-06-23,2025-06,C008,Sara Khan,sara.khan@example.com,1997-03-30,28.0,Hyderabad,Stationery,Desk Organizer,1,625.08,0.15,625.08,531.32,Card,Cancelled,Offline,False
+T1051,2025-06-23,2025-06,C001,Aarav Sharma,,1998-04-12,27.0,Ahmedabad,Stationery,Notebook Pack,4,230.07,0.1,920.28,828.25,Card,Returned,Offline,True
+T1139,2025-06-24,2025-06,C009,Nikhil Verma,nikhil.verma@example.com,1990-02-22,35.0,Pune,Sports,Yoga Mat,2,753.3,0.15,1506.6,1280.61,Card,Cancelled,Online,False
+T1008,2025-06-25,2025-06,C008,Sara Khan,sara.khan@example.com,1997-03-30,28.0,Hyderabad,Electronics,Laptop Sleeve,2,880.37,0.05,1760.74,1672.7,UPI,Cancelled,Online,False
+T1024,2025-06-25,2025-06,C004,Meera Iyer,meera.iyer@example.com,1992-11-20,33.0,Bengaluru,Sports,Running Shoes,2,3620.42,0.0,7240.84,7240.84,UPI,Cancelled,Online,False
+T1006,2025-06-25,2025-06,C006,Ananya Nair,ananya.nair@example.com,1999-12-05,26.0,Kochi,Sports,Yoga Mat,2,730.13,0.15,1460.26,1241.22,Card,Delivered,Online,False
+T1037,2025-06-26,2025-06,C007,Ishaan Patel,ishaan.patel@example.com,1994-07-18,31.0,Surat,Electronics,Wireless Mouse,1,739.86,0.0,739.86,739.86,UPI,Delivered,Online,False
+T1134,2025-06-27,2025-06,C004,Meera Iyer,meera.iyer@example.com,1992-11-20,33.0,Bengaluru,Home & Kitchen,Coffee Mug,4,297.92,0.1,1191.68,1072.51,Cash,Returned,Offline,True
+T1017,2025-06-29,2025-06,C007,Ishaan Patel,,1994-07-18,31.0,Surat,Sports,Yoga Mat,4,669.24,0.15,2676.96,2275.42,Net Banking,Delivered,Offline,False
+T1125,2025-06-30,2025-06,C005,Rohan Das,rohan.das@example.com,1989-06-14,36.0,Kolkata,Stationery,Gel Pen Set,3,148.84,0.0,446.52,446.52,Card,Delivered,Offline,False
